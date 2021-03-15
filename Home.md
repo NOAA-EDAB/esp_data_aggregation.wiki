@@ -1,6 +1,8 @@
-Welcome to the esp_data_aggregation wiki!
+Welcome to the esp_data_aggregation wiki! Here are some collected tidbits for troubleshooting.
 
-What to do if you accidentally commit a file that is too large (>100MB)
+https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
+
+## What to do if you accidentally commit a file that is too large (>100MB)
 - open terminal
 - navigate to git directory (DIR on Windows, ls on Mac)
 - run git reset --soft HEAD~1
