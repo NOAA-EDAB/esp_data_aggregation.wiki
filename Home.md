@@ -1,5 +1,6 @@
 Welcome to the esp_data_aggregation wiki! Here are some collected tidbits for troubleshooting.
 
+## Git workflow key
 https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
 
 ## What to do if you accidentally commit a file that is too large (>100MB)
@@ -8,3 +9,6 @@ https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
 - run git reset --soft HEAD~1
 - this undoes your last commit
 - remove the large file from your commit (add to gitignore) and re-commit
+
+## Windows problems
+- Windows does not recognize case in file names! Do *not* use upper/lowercase as the sole differentiator between files!
