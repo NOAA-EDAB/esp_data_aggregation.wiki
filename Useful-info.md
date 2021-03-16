@@ -15,3 +15,4 @@ https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
 
 ## R quirks
 - Code chunks used to produce figures *cannot* have underscores or spaces in their name (or else the figure numbers will not render properly)
+- If rendering to Word with captions, put two empty lines before and after code chunks containing figures, and place only one figure in each code chunk. Otherwise, captions will not be printed. 
