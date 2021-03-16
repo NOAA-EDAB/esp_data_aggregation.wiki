@@ -12,3 +12,6 @@ https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
 
 ## Windows problems
 - Windows does not recognize case in file names! Do *not* use upper/lowercase as the sole differentiator between files!
+
+## R quirks
+- Code chunks used to produce figures *cannot* have underscores or spaces in their name (or else the figure numbers will not render properly)
