@@ -1,7 +1,8 @@
 Welcome to the esp_data_aggregation wiki! Here are some collected tidbits for troubleshooting.
 
 ## Git workflow key
-https://ohi-science.org/assets/blog_images/workflow_more_info.jpg
+![](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
+Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/github-going-back-in-time).
 
 ## What to do if you accidentally commit a file that is too large (>100MB)
 - open terminal
