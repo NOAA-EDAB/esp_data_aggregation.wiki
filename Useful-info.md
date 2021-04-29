@@ -4,6 +4,16 @@ Welcome to the esp_data_aggregation wiki! Here are some collected tidbits for tr
 ![](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/github-going-back-in-time).
 
+## Cleaning up your .git folder (using the terminal)
+- Quick clean: run `git gc`
+- In-depth cleaning:
+  - Run `git gc` as a first pass
+  - Check if any deleted branches are still listed in the packed-refs file in the .git folder 
+  - If so, delete the lines of the pack file containing the deleted branches' names
+  - Run `git reflog expire --all --expire=now`
+  - Run `git gc --prune=now --aggressive`
+  - Admire how much space you have freed up on your computer
+
 ## What to do if you accidentally commit a file that is too large (>100MB)
 - open terminal
 - navigate to git directory (`DIR` on Windows, `ls` on Mac)
