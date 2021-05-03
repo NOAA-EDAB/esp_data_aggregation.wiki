@@ -21,6 +21,10 @@ Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/gith
 - this undoes your last commit
 - remove the large file from your commit (add to gitignore) and re-commit
 
+# If you accidentally commit a bunch of files to the wrong branch (ex, with Github Actions)
+- Run `git push -f origin HEAD^:main` (or whichever branch you made the mistake on)
+- This undoes the most recent commit on the remote and locally. 
+
 ## Windows problems
 - Windows does not recognize case in file names! Do *not* use upper/lowercase as the sole differentiator between files!
 
