@@ -1,5 +1,7 @@
 Welcome to the esp_data_aggregation wiki! Here are some collected tidbits for troubleshooting.
 
+# Github
+
 ## Git workflow key
 ![](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/github-going-back-in-time).
@@ -21,17 +23,21 @@ Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/gith
 - this undoes your last commit
 - remove the large file from your commit (add to gitignore) and re-commit
 
-# If you accidentally commit a bunch of files to the wrong branch (ex, with Github Actions)
+## If you accidentally commit a bunch of files to the wrong branch (ex, with Github Actions)
 - Run `git push -f origin HEAD^:main` (or whichever branch you made the mistake on)
 - This undoes the most recent commit on the remote and locally. 
 
+# Windows
+
 ## Windows problems
 - Windows does not recognize case in file names! Do *not* use upper/lowercase as the sole differentiator between files!
+
+# R
 
 ## R quirks
 - Code chunks used to produce figures *cannot* have underscores or spaces in their name (or else the figure numbers will not render properly)
 - If rendering to Word with captions, put two empty lines before and after code chunks containing figures, and place only one figure in each code chunk. Otherwise, captions will not be printed. Alternatively, you can separate figures in the same code chunk with `cat("\n\n")`
 
-## Random
+# Random
 - Check out some [repo information](https://api.github.com/repos/NOAA-EDAB/esp_data_aggregation)
 
