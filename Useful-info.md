@@ -39,6 +39,10 @@ Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/gith
 - Code chunks used to produce figures *cannot* have underscores or spaces in their name (or else the figure numbers will not render properly)
 - If rendering to Word with captions, put two empty lines before and after code chunks containing figures, and place only one figure in each code chunk. Otherwise, captions will not be printed. Alternatively, you can separate figures in the same code chunk with `cat("\n\n")`
 
+## Rmarkdown
+
+A [good resource](https://emilyriederer.netlify.app/post/rmarkdown-driven-development/#project) on coding in Rmarkdown.
+
 # Random
 - Check out some [repo information](https://api.github.com/repos/NOAA-EDAB/esp_data_aggregation)
 
