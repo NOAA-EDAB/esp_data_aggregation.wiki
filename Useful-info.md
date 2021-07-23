@@ -43,6 +43,12 @@ Useful info from the [Ocean Health Index blog](https://ohi-science.org/news/gith
 
 A [good resource](https://emilyriederer.netlify.app/post/rmarkdown-driven-development/#project) on coding in Rmarkdown.
 
+## Writing R packages
+- DESCRIPTION file
+  - **Depends:** Version of R (if applicable), plus any packages that need to be **loaded**
+  - **Imports:** Packages that are called with `::` and necessary for your package to run
+  - **Suggests:** Packages that are called with `::` and **not** necessary for your package to run (ex, used only in vignettes)
+
 # Random
 - Check out some [repo information](https://api.github.com/repos/NOAA-EDAB/esp_data_aggregation)
 
