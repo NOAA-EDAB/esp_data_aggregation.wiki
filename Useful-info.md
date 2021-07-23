@@ -48,6 +48,7 @@ A [good resource](https://emilyriederer.netlify.app/post/rmarkdown-driven-develo
   - **Depends:** Version of R (if applicable), plus any packages that need to be **loaded**
   - **Imports:** Packages that are called with `::` and necessary for your package to run
   - **Suggests:** Packages that are called with `::` and **not** necessary for your package to run (ex, used only in vignettes)
+- When a function creates an internal variable, bind the variable locally by assigning it a value of `NULL` at the beginning of the function, as shown in option two [here](https://www.r-bloggers.com/2019/08/no-visible-binding-for-global-variable/)
 
 # Random
 - Check out some [repo information](https://api.github.com/repos/NOAA-EDAB/esp_data_aggregation)
